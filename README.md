@@ -26,8 +26,10 @@ My work focuses on translating forensic expertise into practical, auditable tool
 - **ForenSight**
 - **SAMA Signature Intelligence™**
 - **FraudLab**
+- **MizanDFIR** — Arabic-language review of digital conversations, attachments and timelines after forensic extraction.
+- **SATR (سطر)** — Offline Arabic OCR for converting scanned pages and PDFs into editable Word documents.
 
-*Private projects and platforms; names are listed for professional identification only.*
+*Private projects and platforms; listed for professional identification only.*
 
 ## Public projects and research
 
